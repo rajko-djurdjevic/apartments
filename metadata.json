@@ -1,0 +1,6 @@
+{
+  "name": "Tamanda Apartments",
+  "description": "Premium, mobile-responsive portfolio application for Tamanda Apartments in Lusaka, highlighting fully furnished 2-bedroom and 3-bedroom properties with elegant interactive slide shows and direct booking requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
